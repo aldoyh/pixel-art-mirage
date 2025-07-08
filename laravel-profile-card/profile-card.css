@@ -1,0 +1,26 @@
+:root {
+  --primary: #9370DB;
+  --background: #F5EEF8;
+  --accent: #6A5ACD;
+}
+
+.profile-card {
+  box-sizing: border-box;
+}
+
+.profile-card button {
+  transition: opacity 0.2s;
+  cursor: pointer;
+}
+
+.profile-card button:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 500px) {
+  .profile-card {
+    padding: 1.25rem;
+    max-width: 100%;
+  }
+}

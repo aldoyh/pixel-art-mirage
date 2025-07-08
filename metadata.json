@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Art Mirage",
+  "description": "An application that generates Middle Eastern style pixel art from text prompts using AI, automatically translating prompts to Arabic and applying a watermark.",
+  "requestFramePermissions": []
+}

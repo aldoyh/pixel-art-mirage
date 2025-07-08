@@ -1,0 +1,11 @@
+# Ignore node_modules and vendor
+/node_modules
+/vendor
+/public/storage
+/storage/*.key
+.env
+.env.*
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
