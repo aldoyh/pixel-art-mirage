@@ -14,6 +14,7 @@ Copy `example.blade.php` to `resources/views/example.blade.php` for demo/testing
 ## 3. Load the Inter Font
 
 Add this to your main Blade layout's `<head>`:
+
 ```html
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 ```
@@ -21,6 +22,7 @@ Add this to your main Blade layout's `<head>`:
 ## 4. Include the CSS
 
 Add this to your main Blade layout's `<head>`:
+
 ```html
 <link rel="stylesheet" href="/profile-card.css">
 ```
@@ -28,6 +30,7 @@ Add this to your main Blade layout's `<head>`:
 ## 5. Usage Example
 
 In any Blade view:
+
 ```blade
 @include('components.profile-card', [
     'profilePicture' => 'https://randomuser.me/api/portraits/men/32.jpg',
