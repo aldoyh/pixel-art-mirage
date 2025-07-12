@@ -3,6 +3,7 @@
 ## 1. Add the Component Files
 
 Copy the following files into your Laravel project:
+
 - `profile-card.blade.php` → `resources/views/components/profile-card.blade.php`
 - `profile-card.css` → `public/profile-card.css`
 
@@ -38,8 +39,10 @@ In any Blade view:
 ```
 
 ## 6. Customization
+
 - Adjust colors in `profile-card.css` using the CSS variables.
 - Modify layout or add features in the Blade file as needed.
 
 ## 7. Accessibility & Responsiveness
+
 - The component is accessible and responsive by default, but test with your app's layout for best results.

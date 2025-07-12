@@ -1,0 +1,40 @@
+:root {
+  --primary: #FF0000;
+  --background: #FFF8F0;
+  --accent: #282828;
+}
+
+.yt-analytics-card {
+  box-sizing: border-box;
+  background: var(--background);
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 24px rgba(40,40,40,0.08);
+  padding: 1.5rem;
+  max-width: 24rem;
+  width: 100%;
+  margin: 0 auto;
+  font-family: 'Inter', sans-serif;
+  transition: box-shadow 0.2s;
+}
+
+.yt-analytics-card:hover {
+  box-shadow: 0 8px 32px rgba(40,40,40,0.16);
+}
+
+.yt-analytics-card button {
+  transition: opacity 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  outline: none;
+}
+
+.yt-analytics-card button:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 500px) {
+  .yt-analytics-card {
+    padding: 1.25rem;
+    max-width: 100%;
+  }
+}
