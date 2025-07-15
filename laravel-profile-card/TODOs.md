@@ -18,7 +18,7 @@
 - Load Inter font from Google Fonts (400, 700)
 - Follow accessibility best practices
 
-## The component should:
+## The component should
 
 1. Display profile information in a structured layout:
    - Circular profile picture (120px diameter)
